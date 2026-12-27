@@ -6,6 +6,8 @@ I build software that solves real problems, from mobile wellness applications an
 
 Based in Coeur d'Alene, Idaho. Open to software development, quality assurance, technical support, and data annotation / AI evaluation opportunities.
 
+[Explore my development portfolio](https://github.com/jstanley6/portfolio) · [LinkedIn](https://www.linkedin.com/in/jasonstanl3y/)
+
 ## Current projects
 
 | Project | Focus |
@@ -14,7 +16,7 @@ Based in Coeur d'Alene, Idaho. Open to software development, quality assurance, 
 | **Reign of the Abyss: The Fall of Haven** | Original strategy game in active development for PC and mobile, using Unity and C#. Naval and land operations, world exploration, resource management, and progression systems. |
 | **[Kootenai County Corruption](https://kootenaicountycorruption.org)** | Investigative publishing platform with editorial workflows, public-records tracking, document management, and administrative tools. |
 
-The source repositories for these products are private; the links above lead to their public-facing products where available.
+The production source for these products is not published here; the links above lead to their public-facing products where available.
 
 ## Technical skills
 
@@ -28,10 +30,11 @@ The source repositories for these products are private; the links above lead to 
 
 | Repository | What it demonstrates |
 | --- | --- |
+| [Developer Portfolio](https://github.com/jstanley6/portfolio) | Personal website and selected project demonstrations, with documented local setup. |
+| [Android Conversion Calculator](https://github.com/jstanley6/Android-Conversion-Calc-App) | Java conversion-engine maintenance, all 40 conversions covered by 774 passing standalone regression checks; full Android UI/build still pending. |
 | [Unix Shell (maintenance fork)](https://github.com/jstanley6/unix_shell) | Fork of [Josh's original project](https://github.com/kelvinzero/unix_shell); restoration, reproducible C builds, debugging, and regression testing. |
 | [EWU Basketball Stats Manager](https://github.com/jstanley6/EWU-Basketball-Stats-Manager) | University team development project; documented development environment and setup. |
 | [PlankCooking Project](https://github.com/jstanley6/PlankCooking-Project) | ASP.NET Core and Angular web application project. |
-| [Unity FPS Game](https://github.com/jstanley6/Unity-FPS-Game) | 3D Unity and C# game-development project. |
 | [Reminder Notifications](https://github.com/jstanley6/my-reminder-notifications) | Scheduled reminder delivery using Supabase Edge Functions and GitHub Actions. |
 
 These repositories include historical and educational projects. Some are being refreshed; they are not represented as current production releases.
