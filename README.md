@@ -4,16 +4,18 @@
 
 I build software that solves real problems, from mobile wellness applications and secure publishing platforms to interactive games and development tools. My background combines software development, technical troubleshooting, operations, and a practical approach to testing and reliability.
 
+My independent mobile app and game projects are developed under Resonant Works. My freelance website development and hosting services are offered through my personal developer portfolio.
+
 Based in Coeur d'Alene, Idaho. Open to software development, quality assurance, technical support, and data annotation / AI evaluation opportunities.
 
-[Explore my development portfolio](https://github.com/jstanley6/portfolio) · [LinkedIn](https://www.linkedin.com/in/jasonstanl3y/)
+[Explore my live development portfolio and affordable website services](https://dev.stanleyresearchgroup.com/) · [LinkedIn](https://www.linkedin.com/in/jasonstanl3y/)
 
 ## Current projects
 
 | Project | Focus |
 | --- | --- |
-| **[Serenova](https://play.google.com/store/apps/details?id=com.resonanthealth.serenova)** | Mobile wellness application with mood tracking, guided tools, secure authentication, API integration, and subscription management. |
-| **Reign of the Abyss: The Fall of Haven** | Original strategy game in active development for PC and mobile, using Unity and C#. Naval and land operations, world exploration, resource management, and progression systems. |
+| **[Serenova](https://play.google.com/store/apps/details?id=com.resonanthealth.serenova)** | Resonant Works · Mobile wellness application with mood tracking, guided tools, secure authentication, API integration, and subscription management. |
+| **Reign of the Abyss: The Fall of Haven** | Resonant Works · Original strategy game in active development for PC and mobile, using Unity and C#. Naval and land operations, world exploration, resource management, and progression systems. |
 | **[Kootenai County Corruption](https://kootenaicountycorruption.org)** | Investigative publishing platform with editorial workflows, public-records tracking, document management, and administrative tools. |
 
 The production source for these products is not published here; the links above lead to their public-facing products where available.
