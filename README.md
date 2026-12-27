@@ -28,7 +28,7 @@ The source repositories for these products are private; the links above lead to 
 
 | Repository | What it demonstrates |
 | --- | --- |
-| [Unix Shell](https://github.com/jstanley6/unix_shell) | Linux systems programming in C, command parsing, pipes, aliases, and shell behavior. |
+| [Unix Shell (maintenance fork)](https://github.com/jstanley6/unix_shell) | Fork of [Josh's original project](https://github.com/kelvinzero/unix_shell); restoration, reproducible C builds, debugging, and regression testing. |
 | [EWU Basketball Stats Manager](https://github.com/jstanley6/EWU-Basketball-Stats-Manager) | University team development project; documented development environment and setup. |
 | [PlankCooking Project](https://github.com/jstanley6/PlankCooking-Project) | ASP.NET Core and Angular web application project. |
 | [Unity FPS Game](https://github.com/jstanley6/Unity-FPS-Game) | 3D Unity and C# game-development project. |
